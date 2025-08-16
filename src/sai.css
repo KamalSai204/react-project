@@ -1,0 +1,14 @@
+.sai{
+    display:flex;
+    gap:20px;
+    flex-wrap: wrap;
+}
+.a {
+    margin:20px 100px;
+}
+.g{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
